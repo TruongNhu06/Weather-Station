@@ -1,6 +1,6 @@
 #define BLYNK_TEMPLATE_ID "TMPL6G08pmAO4"
 #define BLYNK_TEMPLATE_NAME "TRAM THOI TIET"
-#define BLYNK_AUTH_TOKEN "29xjw7fX6D0pR_fQWLdEbgNSy44maV36"
+#define BLYNK_AUTH_TOKEN "DIEN_TOKEN_CUA_BAN_VAO_DAY"
 
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
@@ -19,8 +19,8 @@
 #define CAL_TEMP -1
 #define CAL_HUMI 7
 
-char ssid[] = "Phong 9";
-char pass[] = "14022022a";
+char ssid[] = "DIEN_TEN_WIFI_CUA_BAN";
+char pass[] = "DIEN_MAT_KHAU_CUA_BAN";
 
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
 DHT dht(DHTPIN, DHTTYPE);
